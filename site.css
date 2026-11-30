@@ -39,6 +39,17 @@ nav.mn a:hover,nav.mn a[aria-current]{background:var(--mint);color:var(--blue2)}
 .lead{font-size:clamp(18px,2.4vw,20.5px);color:var(--ink2);max-width:640px}
 .heroimg{position:relative}
 .heroimg>img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover;width:100%}
+.hs{position:relative;isolation:isolate;aspect-ratio:3/2;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);background:#dfe9f4}
+.hs .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 0s linear 1.45s}
+.hs .slide.on{opacity:1;z-index:1;transition:opacity 1.4s ease}
+.hs .slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform 7s ease-out}
+.hs .slide.on img{transform:scale(1.06)}
+.hs .hdots{position:absolute;left:0;right:14px;bottom:12px;display:flex;justify-content:flex-end;gap:4px;z-index:3}
+.hs .hdots button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.hs .hdots button:before{content:"";width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.65);box-shadow:0 1px 3px rgba(0,0,0,.45);transition:width .3s,background .3s}
+.hs .hdots button.on:before{width:24px;background:#fff}
+.hs .hdots button:focus-visible{outline:2px solid #fff;border-radius:6px}
+@media (prefers-reduced-motion:reduce){.hs .slide{transition:none}.hs .slide img,.hs .slide.on img{transition:none;transform:none}}
 .float{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14.5px;font-weight:700;max-width:240px}
 .float .dot{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;flex:0 0 34px}
 .f1{left:-18px;bottom:22px}.f2{right:-12px;top:20px}
