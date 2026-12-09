@@ -167,3 +167,14 @@ footer .bot{border-top:1px solid #213a5e;margin-top:30px;padding-top:18px;displa
 @media(max-width:900px){footer .g{grid-template-columns:1fr 1fr}}@media(max-width:560px){footer .g{grid-template-columns:1fr}}
 .wafloat{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1fa855;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.45)}
 .wafloat svg{width:30px;height:30px}
+
+/* cs-logofix-1: both edition logos (9 Dec 2026) */
+.logo .marks{display:flex;align-items:center;gap:3px;flex:0 0 auto}
+.logo .marks img{width:40px;height:40px;object-fit:contain}
+.edlogos{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.edlogos a{display:flex;align-items:center;gap:12px;flex:1 1 220px;max-width:300px;padding:10px 14px;background:#fff;border:1px solid #dfe5ec;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:800;font-size:16px;line-height:1.2;box-shadow:0 2px 10px rgba(10,40,80,.06)}
+.edlogos a img{width:64px;height:64px;object-fit:contain;flex:0 0 auto}
+.edlogos a small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+.ed .lg img{width:64px!important;height:64px!important}
+.kick .kmark{width:56px;height:56px;object-fit:contain;flex:0 0 auto}
+@media(max-width:400px){.logo .marks img{width:34px;height:34px}.edlogos a{max-width:none}}
