@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://caresuite.github.io/software/sitemap.xml
