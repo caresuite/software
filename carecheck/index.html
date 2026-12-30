@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="msvalidate.01" content="75A9571D2B73D7AA09FFF3D58B8A226F" />
+<title>CARECHECK — Free Care Home Record &amp; Care-Visit Risk Checker | CareSuite</title>
+<meta name="description" content="Free 2-minute CARECHECK for Nigerian care homes and home-care agencies: check your records and care visits, then get the free checklist on WhatsApp.">
+<link rel="canonical" href="https://caresuite.github.io/software/carecheck/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0A3F8F">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CareSuite">
+<meta property="og:title" content="CARECHECK — Free Care Home Record &amp; Care-Visit Risk Checker"><meta property="og:description" content="Are your records and visits protecting your residents — and your reputation? Do the free 2-minute CARECHECK.">
+<meta property="og:url" content="https://caresuite.github.io/software/carecheck/"><meta property="og:image" content="https://caresuite.github.io/software/img/hero-homecare.webp"><meta property="og:locale" content="en_NG">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CARECHECK — Free Care Home Record Checker"><meta name="twitter:description" content="Free 2-minute CARECHECK for care homes and home-care agencies in Nigeria."><meta name="twitter:image" content="https://caresuite.github.io/software/img/hero-homecare.webp">
+<link rel="icon" href="https://caresuite.github.io/software/img/domiciliary-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>:root{--brand:#146c60}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+.cc-main{background:#f4f6f9;padding:18px 0 8px;overflow-x:hidden}
+.cc-wrap{max-width:760px;margin:0 auto;padding:14px}
+.cc-preview{background:#fff3cd;border:1px solid #e3c878;color:#5c4a00;border-radius:12px;padding:10px 14px;font-weight:700;text-align:center;margin:4px 0 14px}
+.cc-hero{background:var(--brand);color:#fff;border-radius:16px;padding:22px;margin:0 0 16px}
+.cc-kw{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px;font-weight:800;letter-spacing:.06em;font-size:.85rem;margin-bottom:10px}
+.cc-hero h1{margin:0 0 8px;font-size:clamp(1.35rem,5.5vw,1.8rem);line-height:1.25}
+.cc-hero p{margin:0;opacity:.96}
+.cc-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.cc-step{background:#fff;border:1px solid #dde4ec;border-radius:12px;padding:10px 12px;font-size:.9rem}
+.cc-step b{display:block;color:var(--brand)}
+@media(max-width:560px){.cc-steps{grid-template-columns:1fr}.cc-row{grid-template-columns:1fr}}
+.cc-card{background:#fff;border:1px solid #dde4ec;border-radius:16px;padding:18px;margin:0 0 16px;box-shadow:0 2px 10px rgba(20,40,70,.06)}
+.cc-wrap h2{margin:0 0 10px;font-size:1.15rem;line-height:1.3}
+.cc-wrap label{display:block;font-weight:600;margin:14px 0 4px}
+.cc-wrap input,select,textarea{width:100%;padding:12px;border:1px solid #b9c4d1;border-radius:10px;font-size:16px;background:#fff;color:#16202b}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#b3261e;outline:2px solid rgba(179,38,30,.25)}
+.cc-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cc-wrap button,.cc-wrap .cc-btn{display:block;width:100%;text-align:center;background:var(--brand);color:#fff;border:0;border-radius:12px;padding:14px 18px;min-height:52px;font-size:1rem;font-weight:700;cursor:pointer;text-decoration:none;margin-top:16px}
+.cc-wrap button:focus-visible,.cc-wrap .cc-btn:focus-visible,.cc-wrap input:focus-visible,.cc-wrap textarea:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.cc-btn-wa{background:#0b6e3f;font-size:1.05rem}
+.cc-result{display:none;background:#eef7ee;border:1px solid #bfe0bf;border-radius:12px;padding:14px;margin-top:14px;white-space:pre-line;overflow-wrap:anywhere}
+.cc-check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:12px 0;cursor:pointer}
+.cc-check input{width:24px;height:24px;flex:0 0 24px;margin:1px 0 0;accent-color:var(--brand)}
+.cc-small{font-size:.9rem;color:#4a5a6a}
+.cc-warn{background:#fff7e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px}
+.cc-errors{display:none;background:#fdecea;border:1px solid #f2b8b5;color:#7a1a14;border-radius:12px;padding:12px 14px;margin-top:14px}
+.cc-errors ul{margin:6px 0 0;padding-left:20px}
+.cc-wrap ul.cc-get{margin:8px 0;padding-left:20px}
+
+
+.cc-wrap img{max-width:100%}.cc-logos{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:0 0 14px}.cc-logos img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:14px;padding:6px}.cc-price{background:#eef4fb;border:1px solid #cfdff2;border-radius:16px;padding:18px;margin:0 0 16px;overflow-wrap:anywhere}.cc-price a{font-weight:700}
+</style>
+<script src="../assets/copyguard.js" defer></script>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-7JLRGQ4523"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7JLRGQ4523');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="wrap"><span>Care software made in Nigeria by DAPDEK Global Ventures</span><span><a href="https://wa.me/2348062273394">WhatsApp +234 806 227 3394</a> · <a href="mailto:dapdekglobalventures@gmail.com">dapdekglobalventures@gmail.com</a></span></div></div>
+<header class="hd"><div class="wrap">
+<a class="logo" href="../"><span class="marks"><img src="../img/domiciliary-mark.webp" alt="CareSuite Domiciliary logo" width="40" height="40"><img src="../img/residential-mark.webp" alt="CareSuite Residential logo" width="40" height="40"></span><span>CareSuite<small>Home care &amp; care homes</small></span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="mn" id="nav" aria-label="Main"><a href="../">Home</a><a href="../domiciliary/">Home care</a><a href="../residential/">Care homes</a><a href="../complete/">Both</a><a href="../phone-apps/">Phone apps</a><a href="../features/">Features</a><a href="../blog/">Blog</a><a href="../pricing/">Pricing</a><a href="../downloads/">Downloads</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
+</div></header>
+<main id="main" class="cc-main"><div class="cc-wrap">
+<div class="cc-logos"><img src="../img/domiciliary-mark.webp" alt="CareSuite Domiciliary logo" width="64" height="64"><img src="../img/residential-mark.webp" alt="CareSuite Residential logo" width="64" height="64"><img src="../img/complete-mark.webp" alt="CareSuite Complete logo" width="64" height="64"></div>
+
+<div class="cc-hero"><span class="cc-kw">CARECHECK</span><h1>One missed record can cost a care home a family's trust</h1><p>A free 2-minute CARECHECK for care homes: are your records and visits protecting your residents — and your reputation?</p></div>
+<div class="cc-steps">
+<div class="cc-step"><b>Step 1</b>Do the free 2-minute check below.</div>
+<div class="cc-step"><b>Step 2</b>Fill the 5 short details.</div>
+<div class="cc-step"><b>Step 3</b>Tap the WhatsApp button and press send. We reply on WhatsApp with your free file.</div>
+</div>
+
+<section class="cc-card"><h2>Is your care home's record-keeping safe?</h2>
+<p>Tick what is true today. Be honest — nobody sees your answers unless you
+send them on WhatsApp below.</p>
+<label class="cc-check"><input type="checkbox" name="care" value="2"><span>Every resident has one up-to-date care plan staff can find in under a minute</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="2"><span>Medication given is recorded at the time, with who gave it</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="2"><span>Falls, incidents and near-misses are logged the same day</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="1"><span>Family updates go out on a set schedule, not only when there is a problem</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="1"><span>Staff rota, attendance and handover notes are in one place</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="2"><span>You can produce a resident's full history quickly if an inspector or family asks</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="2"><span>Records are backed up somewhere other than one person's phone or notebook</span></label>
+<label class="cc-check"><input type="checkbox" name="care" value="1"><span>Only authorised staff can see sensitive resident information</span></label>
+<button type="button" onclick="scoreChecks('care','careResult','CARECHECK record-keeping',[
+ 'Strong base. Your next gain is speed: one system instead of scattered books and chats.',
+ 'Good start, with risky gaps. One missed record can become a family or inspection problem.',
+ 'High risk. Paper and phone records are likely costing you time and trust — fix the basics first.'])">See my CARECHECK score</button>
+<div class="cc-result" id="careResult" aria-live="polite"></div></section>
+
+<section class="cc-card"><h2>Care-visit risk checker</h2>
+<p class="cc-small">A planning aid for managers, not medical advice and not a
+substitute for professional assessment. Tick what applies to one resident.</p>
+<label class="cc-check"><input type="checkbox" name="risk" value="3"><span>Resident had a fall or near-fall in the last 30 days</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="2"><span>New or changed medication in the last 14 days</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="2"><span>Eating or drinking noticeably less than usual</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="3"><span>New confusion, agitation or withdrawal</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="2"><span>Skin redness, wound or pressure-area concern</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="2"><span>Missed or late care visits this week</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="1"><span>Family has raised a concern that is not yet closed</span></label>
+<label class="cc-check"><input type="checkbox" name="risk" value="1"><span>Care plan not reviewed in the last 30 days</span></label>
+<button type="button" onclick="riskScore()">Check visit risk</button>
+<div class="cc-result" id="riskResult" aria-live="polite"></div></section>
+<section class="cc-card"><h2>What you get free</h2><ul class="cc-get"><li>The CARECHECK record-keeping checklist — the gaps to close first, in order.</li><li>A plain-English reading of your score and what to fix this week.</li><li>If you want it: a guided CareSuite demo using your own situation.</li></ul></section>
+
+<section class="cc-price"><h2>CareSuite pricing and free trial</h2><p>CareSuite Domiciliary and CareSuite Residential are each ₦350,000 per year or ₦1,500,000 Lifetime. CareSuite Complete is ₦550,000 per year or ₦2,500,000 Lifetime. Unlimited staff, clients/residents and family members; phone apps free with the office licence. Start with a free 7-day trial — no card.</p><p><a href="../pricing/">See full CareSuite pricing and how the free trial works</a> · <a href="../">CareSuite home</a></p></section>
+<section class="cc-card" id="get-file"><h2>Get your free CARECHECK checklist</h2>
+<p>Fill these 5 details first, then tap the WhatsApp button. WhatsApp opens
+with everything already typed — you press send yourself. We then reply on
+WhatsApp with your free CARECHECK checklist.</p>
+<p class="cc-small">Honest note: this page has no automatic download or email
+system. Nothing is sent until you press send in WhatsApp, and a person
+replies to you there. We reply only about this request — no spam, no mass
+messages.</p>
+<label for="lname">Your name *</label>
+<input id="lname" autocomplete="name" required>
+<label for="lorg">Care home / organisation *</label>
+<input id="lorg" autocomplete="organization" placeholder="e.g. Sunrise Care Home" required>
+<div class="cc-row">
+<div><label for="lcity">City *</label>
+<input id="lcity" autocomplete="address-level2" required></div>
+<div><label for="lwhats">Your WhatsApp number *</label>
+<input id="lwhats" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 0803 000 0000" required></div>
+</div>
+<label for="lproblem">Your biggest problem right now *</label>
+<textarea id="lproblem" rows="3" required></textarea>
+<label class="cc-check"><input type="checkbox" id="lconsent">
+<span>I agree you may contact me on WhatsApp about this request. *</span></label>
+<div class="cc-errors" id="leadErrors" role="alert"></div>
+<a class="cc-btn cc-btn-wa" id="waBtn" href="https://wa.me/2348062273394?text=CARECHECK%0AName%3A%20%0AOrganisation%3A%20%0ACity%3A%20%0AWhatsApp%3A%20%0ABiggest%20problem%3A%20%0ATool%20result%3A%20%0ASource%3A%20utm_source%3Dlanding_page%26utm_medium%3Dwhatsapp%26utm_campaign%3Dlead_magnet_jan2027%26utm_content%3Dcarecheck" target="_blank" rel="noopener"
+ data-keyword="CARECHECK" data-utm-medium="whatsapp"
+ data-utm-campaign="lead_magnet_jan2027">Send CARECHECK details on WhatsApp</a>
+<p class="cc-small">One button, one step: your details, your check result and
+where you saw this page are already typed in the WhatsApp message.</p>
+</section>
+
+
+<p class="cc-small" style="text-align:center">CareSuite by DAPDEK Global Ventures · WhatsApp +234 806 227 3394 · Planning aid only, not medical advice.</p>
+</div></main>
+<footer><div class="wrap"><div class="g">
+<div><p class="fh">CareSuite</p><p>Care records, rota, family updates and billing for home-care agencies and care homes. Made in Nigeria by DAPDEK Global Ventures.</p><button class="sharebtn onDark sm" type="button" data-share-title="CareSuite care software" data-share-text="care software for Nigerian home-care agencies and care homes" data-share-url="https://caresuite.github.io/software/" aria-label="Share CareSuite care software"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share CareSuite</span></button></div>
+<div><p class="fh">Software</p><a href="../domiciliary/">CareSuite Domiciliary</a><a href="../residential/">CareSuite Residential</a><a href="../phone-apps/">Phone apps</a><a href="../features/">Features</a><a href="../downloads/">Downloads</a><a href="../pricing/">Pricing</a></div>
+<div><p class="fh">Learn</p><a href="../blog/">Blog</a><a href="../faq/">FAQ</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="https://dapdekglobalventures-beep.github.io/dapdeksystems/">DAPDEK website</a></div>
+<div><p class="fh">Talk to us</p><a href="https://wa.me/2348062273394">WhatsApp +234 806 227 3394</a><a href="mailto:dapdekglobalventures@gmail.com">dapdekglobalventures@gmail.com</a><p style="margin:8px 0 0">Road 7, Amazing Grace House, Ikangba Housing Estate, Ijebu-Ode, Ogun State, Nigeria</p></div>
+</div><div class="bot"><span>© 2026 DAPDEK Global Ventures. All rights reserved. No copying without permission. CareSuite is a DAPDEK product.</span><span>No internet needed inside a care home. Your records stay on your own computer.</span></div></div></footer>
+<script>(function(){var b=document.querySelector('.menu'),n=document.querySelector('nav.mn');if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();</script>
+<script>const PAGE={keyword:'CARECHECK',number:'2348062273394',content:'carecheck'};
+
+const $=id=>document.getElementById(id);
+const fmt=n=>'₦'+Math.round(n).toLocaleString('en-NG');
+const raw=id=>{const v=parseFloat($(id).value);return isNaN(v)?0:v};
+let toolParts={};let toolSummary='Tool not completed yet';
+function show(id,text,summary){const e=$(id);e.style.display='block';e.textContent=text;
+  if(summary){toolParts[id]=summary;toolSummary=Object.values(toolParts).join('; ');updateWa()}}
+function scoreChecks(name,resultId,label,bands){
+  let s=0,t=0;document.querySelectorAll('input[name="'+name+'"]').forEach(c=>{t+=+c.value;if(c.checked)s+=+c.value});
+  const pct=t?Math.round(s/t*100):0;
+  const msg=pct>=75?bands[0]:pct>=45?bands[1]:bands[2];
+  show(resultId,'Your score: '+s+' / '+t+' ('+pct+'%)\n'+msg,
+       label+' score '+s+'/'+t+' ('+pct+'%)');
+}
+function cleanUtm(v,fallback){return /^[A-Za-z0-9._-]{1,60}$/.test(v||'')?v:fallback}
+function utm(){
+  const q=new URLSearchParams(window.location.search);
+  return {
+    utm_source:cleanUtm(q.get('utm_source'),'landing_page'),
+    utm_medium:cleanUtm(q.get('utm_medium'),'whatsapp'),
+    utm_campaign:cleanUtm(q.get('utm_campaign'),'lead_magnet_jan2027'),
+    utm_content:cleanUtm(q.get('utm_content'),PAGE.content)
+  };
+}
+function field(id){return $(id).value.trim()}
+function buildText(){
+  const u=utm();
+  return PAGE.keyword+'\n'
+    +'Name: '+field('lname')+'\n'
+    +'Organisation: '+field('lorg')+'\n'
+    +'City: '+field('lcity')+'\n'
+    +'WhatsApp: '+field('lwhats')+'\n'
+    +'Biggest problem: '+field('lproblem')+'\n'
+    +'Tool result: '+toolSummary+'\n'
+    +'Source: utm_source='+u.utm_source+'&utm_medium='+u.utm_medium
+    +'&utm_campaign='+u.utm_campaign+'&utm_content='+u.utm_content;
+}
+function updateWa(){
+  const a=$('waBtn');if(!a)return;
+  a.href='https://wa.me/'+PAGE.number+'?text='+encodeURIComponent(buildText());
+}
+function validateLead(){
+  const problems=[];
+  const required=[['lname','your name'],['lorg','your organisation'],
+    ['lcity','your city'],['lwhats','your WhatsApp number'],
+    ['lproblem','your biggest problem']];
+  required.forEach(([id,label])=>{
+    const bad=!field(id);$(id).setAttribute('aria-invalid',bad?'true':'false');
+    if(bad)problems.push('Please enter '+label+'.');
+  });
+  if(field('lwhats')){
+    const digits=field('lwhats').replace(/\D/g,'');
+    const bad=digits.length<10||digits.length>15;
+    $('lwhats').setAttribute('aria-invalid',bad?'true':'false');
+    if(bad)problems.push('Please enter a valid WhatsApp number (10–15 digits, e.g. 0803 000 0000).');
+  }
+  if(!$('lconsent').checked)problems.push('Please tick the consent box so we may reply about this request.');
+  const box=$('leadErrors');
+  if(problems.length){
+    box.style.display='block';
+    box.innerHTML='<strong>Almost there:</strong><ul>'+problems.map(p=>'<li>'+p+'</li>').join('')+'</ul>';
+    const first=required.map(([id])=>id).find(id=>!field(id))
+      ||(field('lwhats')&&$('lwhats').getAttribute('aria-invalid')==='true'?'lwhats':'lconsent');
+    $(first).focus();
+    return false;
+  }
+  box.style.display='none';box.innerHTML='';
+  return true;
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  ['lname','lorg','lcity','lwhats','lproblem'].forEach(id=>{
+    $(id).addEventListener('input',updateWa);
+  });
+  $('waBtn').addEventListener('click',e=>{
+    updateWa();
+    if(!validateLead())e.preventDefault();
+  });
+  updateWa();
+});
+
+function riskScore(){let s=0;document.querySelectorAll('input[name="risk"]:checked').forEach(c=>s+=+c.value);
+ let level,action;
+ if(s>=7){level='HIGH';action='Manager review today: visit or call, check the care plan and medication record, update family, and log every action with times.'}
+ else if(s>=4){level='MEDIUM';action='Review within 24 hours: confirm visits happened, recheck the flagged items, and close the family concern in writing.'}
+ else{level='LOWER';action='Keep the routine: record each visit as it happens and review the care plan on schedule.'}
+ show('riskResult','Risk score: '+s+' — '+level+'\n'+action,
+      'Care-visit risk '+s+' ('+level+')')}
+</script>
+</body></html>
